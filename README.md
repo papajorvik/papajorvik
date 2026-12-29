@@ -1,12 +1,12 @@
-# 💫 Hi 👋, I'm Dev Tyagi
+# 💫 Hi 👋, I'm Jorvik
 **A passionated coder and creative thinker**
 
-Email Me 👉 ✉️ **devtyagi1020@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **papajorvik@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** Orin, a small tech startup with my friends.
 - 🌱 **I’m currently learning:** Full flash developing.
 - 💬 **Ask me about:** Collaboration, Tech Support.
-- 📫 **How to reach me:** devtyagi1020@gmail.com
+- 📫 **How to reach me:** papajorvik@gmail.com
 - 😄 **Pronouns:** He/Him
 - ⚡ **Fun fact:** Github can't hire me, cz iam too expensive for them.
 
